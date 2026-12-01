@@ -1,0 +1,13 @@
+SpineCordSharedData/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+aim2_forecasting_results/
+*.dat
+*.edf
+*.mat
+*.npy
+*.npz
+.DS_Store
+aim2_complete_results/
