@@ -1,25 +1,16 @@
-<<<<<<< HEAD
-=======
-# Keep the DABI data and local environment out of GitHub
->>>>>>> 01c52409ee58daa3859be93db2468f1727f7f2ef
+# Dataset and local environment
 SpineCordSharedData/
 .venv/
 venv/
 __pycache__/
 .ipynb_checkpoints/
 aim2_forecasting_results/
-<<<<<<< HEAD
-=======
+aim2_complete_results/
+.DS_Store
 
 # Raw or derived recordings
->>>>>>> 01c52409ee58daa3859be93db2468f1727f7f2ef
 *.dat
 *.edf
 *.mat
 *.npy
 *.npz
-<<<<<<< HEAD
-.DS_Store
-aim2_complete_results/
-=======
->>>>>>> 01c52409ee58daa3859be93db2468f1727f7f2ef
