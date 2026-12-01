@@ -1,0 +1,14 @@
+# Keep the DABI data and local environment out of GitHub
+SpineCordSharedData/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+aim2_forecasting_results/
+
+# Raw or derived recordings
+*.dat
+*.edf
+*.mat
+*.npy
+*.npz
